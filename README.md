@@ -1,1 +1,1 @@
-# Hello
+[![Phước Nguyễn Quang on CertDirectory](https://certdirectory.io/badge/phuoc-nguyen-quang.svg?style=card&theme=dark)](https://certdirectory.io/profile/phuoc-nguyen-quang?utm_source=github&utm_medium=readme)
